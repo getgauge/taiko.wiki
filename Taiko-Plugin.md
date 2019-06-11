@@ -6,9 +6,9 @@ Taiko features can be extended via plugins which can allow users to take more ad
 Below are a few scenarios where plugins can help extending taiko:
 
 - combine set of taiko actions and provide apis for it (eg: taiko-paypal - which can let users do paypal payment)
-- expose more of ChromeDevtoolsProtocols apis (eg: taiko-diagnostics - which can let users perform diagnostics - -- actions over the website, taiko-screencast - which can let users record a video of the script running)
+- expose more of ChromeDevtoolsProtocols apis (eg: taiko-diagnostics - which can let users perform diagnostics actions over the website, taiko-screencast - which can let users record a video of the script running)
 - provide selectors based on frameworks (eg: taiko-react - which can give selectors specific to react frameworks)
-override taiko apis (eg: taiko-android - which can override openBrowser api to launch browser in an android device)
+- override taiko apis (eg: taiko-android - which can override openBrowser api to launch browser in an android device)
 
 ### Conventions
 
