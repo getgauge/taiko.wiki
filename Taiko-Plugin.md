@@ -19,7 +19,7 @@ Below are a few scenarios where plugins can help extending taiko:
 - Plugins should implement ‘exec()’ method to extend taiko CLI to execute any action. 
 - Plugins should add capability in their package.json if they have execute functionality.
  ```
-taiko-capability:[‘exec’]` - in plugins package.json 
+capability:[‘subcommands’]` - in plugins package.json 
 ```
 Only if the package.json has the above capability added taiko will consider it to be a subcommand. 
 
