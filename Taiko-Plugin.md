@@ -25,8 +25,9 @@ Only if the package.json has the above capability added taiko will consider it t
 
 ### Plugin Workflow
 
-#### Example:
+![Taiko plugin workflow](https://user-images.githubusercontent.com/6358540/59250814-ebe81b80-8c45-11e9-80ab-6ab17df24aa5.png)
 
+#### Example:
 ```
 const { openBrowser, goto, write, press, closeBrowser , inputField, into, screencast} = require('taiko');
 
