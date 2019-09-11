@@ -7,7 +7,10 @@ Solution proposed:
 3. The elementList will expose same apis as elementWrapper which will route to the first elementWrapper of the list.
 4. Users can loop through the list and write some manual logic.
 
-Exmaples:
+Examples:
+
     button('foo') will return a list of elementWrappers i.e. [elementWrapper1, elementWrapper2 …]
+
     button('foo')[0] will be a elementWrapper. I.e. {get, value, exists, isDisabled…}
+
     button('foo') will also be a elementWrapper. I.e. {get, value, exists, isDisabled…}. ( This will be similar to button('foo')[0] ).
