@@ -4,7 +4,7 @@ This ADR has been recorded retrospectively.
 
 ## Status
 
-Accepted
+Proposed
 
 
 ## Context
