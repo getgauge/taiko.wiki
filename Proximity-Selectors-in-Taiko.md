@@ -112,6 +112,7 @@ call combinatorial search recursively until the final element is found
 
 #### Reference implementation in Taiko: 
 https://github.com/getgauge/taiko/blob/master/lib/proximityElementSearch.js - Proximity selector logics
+
 https://github.com/getgauge/taiko/blob/master/lib/handlers/domHandler.js - DOM computations
 
 
